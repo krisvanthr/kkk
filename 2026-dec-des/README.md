@@ -15,6 +15,10 @@ Then use the values by name, for example `background-color: var(--box-coral)` or
 - `tokens.css` holds the colors, sizes and text styles as CSS.
 - `tokens.json` holds the same values with a note on where each is used.
 
+## Building a website
+
+Read [WEBSITE-KIT.md](../WEBSITE-KIT.md) first. It has the build steps, reference sites and animation tools.
+
 ## Color
 
 There are two box palettes. Use one per page; do not mix them.
