@@ -4,7 +4,7 @@ Use this page before building any website with this system. It turns a plain req
 
 ## How to build
 
-1. **Start from a reference.** Pick one site below, or ask for one the person likes. Take its pacing, scale and mood. Do not copy its artwork, text or code.
+1. **Start from a reference.** Pick one site or style guide below, or ask for one the person likes. Take its pacing, scale and mood. Do not copy its artwork, text or code.
 2. **Design first.** Choose type, color and layout that suit the subject. Use this system's tokens where the page belongs to this brand.
 3. **Add motion second.** Plan one main moment, such as a scroll reveal, layered parallax or a 3D object that follows the pointer. Keep the rest quiet.
 4. **Reuse before inventing.** Look in the ready-made libraries for an effect that fits, then restyle it with these tokens.
@@ -30,6 +30,21 @@ Shown in Joanna Stoffregen's reel of 8 December 2026, as listed in a public writ
 
 The reel also credits patch by alex and the ASO Runway concept by Danny Walter. No site link was given for either.
 
+## Style library
+
+[Awesome DESIGN.md](https://github.com/VoltAgent/awesome-design-md) has 134 written style guides for well-known sites, MIT licensed. Copies are in [style-library](style-library/README.md). Pick one as a reference for scale, spacing and mood. Never reuse the company's name, logo or private fonts, or make a page that could pass for its site.
+
+| To make a page feel | Start with |
+| --- | --- |
+| Calm and trustworthy, with deep violet and pale light sections | mercury |
+| Precise and minimal, for software | linear.app, vercel |
+| Warm and document-like | notion, basecamp |
+| Cinematic, with large photos | apple, tesla |
+| Bold and loud, for sport or fashion | nike |
+| Colorful and playful | figma, gamma |
+| Warm, for food, drink or hospitality | starbucks, airbnb |
+| Like a magazine | wired, theverge |
+
 ## Tools from the reel
 
 | Tool | Use it for | Terms |
@@ -53,8 +68,7 @@ The reel describes nine skills but does not name them. These are substitutes pic
 | Animator | [GSAP Skills](https://github.com/greensock/gsap-skills), the official set | MIT |
 | Ready-made animations | [Magic UI](https://github.com/magicuidesign/magicui) | MIT |
 | Ready-made animations | [React Bits](https://github.com/DavidHDev/react-bits) | Free to use in a site; the components cannot be resold or redistributed |
-| Style examples | [Awesome DESIGN.md](https://github.com/VoltAgent/awesome-design-md) | MIT |
 
 ## Already in this repository
 
-`.claude/skills` holds unmodified copies of Frontend Design (from anthropics/skills at 719bc4d) and four GSAP skills: core, timeline, ScrollTrigger and performance (from greensock/gsap-skills at aed9cfd). Each folder includes its license. Claude Code finds them when it is opened in this repository. The other projects are links only.
+`.claude/skills` holds unmodified copies of Frontend Design (from anthropics/skills at 719bc4d) and four GSAP skills: core, timeline, ScrollTrigger and performance (from greensock/gsap-skills at aed9cfd). Each folder includes its license. Claude Code finds them when it is opened in this repository. `style-library` holds copies of the 134 style guides. The other projects are links only.
