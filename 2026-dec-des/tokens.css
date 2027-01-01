@@ -1,0 +1,36 @@
+/* 2026 dec des — generated from tokens.json */
+:root {
+  --text-black: #000000;
+  --text-white: #ffffff;
+  --page-gray: #f5f5f5;
+  --band-gray: #a9a9a9;
+  --band-navy: rgb(0, 45, 82);
+  --box-blue: rgb(80, 147, 255);
+  --box-blue-wide: rgb(79, 129, 255);
+  --box-indigo: rgb(88, 113, 212);
+  --box-coral: #ff7f50;
+  --space-20: 20px;
+  --space-50: 50px;
+  --radius-box: 20px;
+  --bar-height: 150px;
+  --section-height: 500px;
+  --font-sans: Arial, sans-serif;
+}
+
+.logo {
+  font-family: var(--font-sans);
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.nav-link {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.footer-text {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  font-weight: 400;
+}
